@@ -2312,6 +2312,16 @@ window.addEventListener("load",()=>{
     if (q.has("t"))  fire("tSlider",  Math.min(100,Math.max(0,parseFloat(q.get("t"))||37)));
     if (q.has("ph")) fire("phSlider", Math.min(13,Math.max(1,parseFloat(q.get("ph"))||7)));
     if (q.has("speed")) S.speed=Math.min(3,Math.max(0.5,parseFloat(q.get("speed"))||1));
+    /* ?build=<bond> opens the Bond builder at that bond (polypeptide, maltose, starch, cellulose, triglyceride,
+       phospholipid); ?build=fold opens it with the chain complete, ready to fold. For links from a page that names
+       one of these and shows it more simply (20 Nov 2026: the Year 7 cell game's IB boxes). */
+    if (q.has("build")){ const k=q.get("build");
+      if (k==="fold"){ setMode("build"); const b=S.build, left=b.target.slice(b.done);
+        b.chain.push(...left); b.water+=left.length; b.done=b.target.length; b.complete=true;
+        setEx("polypeptide"); refreshBuildUI();
+        document.getElementById("stageHint").textContent="The chain is complete. Press “Fold the chain →” on the left.";
+        narrate("the polypeptide is complete. Now fold it!", false); }
+      else if (EX_LIST.some(e=>e[0]===k)){ setMode("build"); setEx(k); } }
     if (q.has("open")) setTimeout(()=>{ if(S.needSpawn){spawnAll(); S.needSpawn=false;}
       const key=q.get("open");
       const pick=S.particles.find(p=>p.stype===key||p.etype===key||(key==="inhib"&&p.kind==="inhib"));

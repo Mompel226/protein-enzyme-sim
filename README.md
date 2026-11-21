@@ -35,6 +35,7 @@ Six guided builds, all using the same pick-the-leaving-atoms chemistry (–OH + 
 - **Temperature** and **pH** sliders: heat raises collision speed and vibration until weak bonds snap (staggered, weakest first); pH flips R-group charges and breaks ionic bonds. Mild pH shifts are reversible; extremes and heat damage are **permanent** — cooling never refolds a cooked enzyme. The covalent disulfide survives both.
 - **Under the microscope / inspector:** enzymes are shown OPENED UP — the chain spread as a wide hairpin so every numbered bond line (matching the live bond list) visibly joins its two amino acids; broken bonds show as snapped red stubs. An in-inspector strip switches between every molecule in the beaker.
 - Live, minimizable **concentration–time graph** (starch / glycogen / maltose / glucose) with hover readout, timer, pause, speed and reset.
+- **A link can open the Bond builder at one bond** (20 Nov 2026): `?build=polypeptide` (or `maltose`, `starch`, `cellulose`, `triglyceride`, `phospholipid`); `?build=fold` opens it with the chain complete, ready to fold. Without `build` the sim opens on the Enzyme lab, as before. The Year 7 cell game's IB boxes link here (its `js/game/quest.js` `OUT`).
 
 ## Scientific honesty
 
