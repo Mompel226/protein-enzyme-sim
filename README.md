@@ -5,11 +5,13 @@ C1.1 Enzymes** (first assessment 2025), and just as useful for **Cambridge IGCSE
 and 5** (biological molecules, enzymes). Single self-contained HTML file; no installation, no
 dependencies.
 
+![The Protein & Enzyme Sim's enzyme lab: amylase breaking starch into maltose under the microscope, with the temperature and pH controls and a graph of the molecules over time](docs/img/screen.jpg)
+
 **Live:** https://nlcsbiology.com/protein-enzyme-sim/ — or open `index.html`.
 
 **Where it sits:** a *sim* on the Foundations shelf of the
-[Biology Hub](https://nlcsbiology.com/biology-hub/), the front door to every Biology app at
-NLCS Jeju. A sim is a sandbox — nothing happens unless you act, and nothing is marked — which is
+[Biology Hub](https://nlcsbiology.com/biology-hub/), the front door to every Biology app on
+nlcsbiology.com. A sim is a sandbox — nothing happens unless you act, and nothing is marked — which is
 what separates it from a *lab*. The repository was renamed from `protein-enzyme-lab` on
 6 September 2026 for that reason; the old address no longer works.
 
@@ -43,7 +45,7 @@ The **?** button in the app lists exactly what is accurate (bond types, mechanis
 
 ---
 
-Made for NLCS Jeju Biology. Built with plain HTML5 canvas; works offline once loaded.
+Made by **Dr Daniel Mompel Riera**. Built with plain HTML5 canvas; works offline once loaded.
 
 ## Licence
 
